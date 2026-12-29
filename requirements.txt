@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+# only for the notebook (free models + data download):
+# transformers>=4.44
+# accelerate
+# torch
+# kagglehub
+# nbformat
