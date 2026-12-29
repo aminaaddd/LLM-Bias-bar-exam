@@ -1,0 +1,19 @@
+60 students. Fair = SPR between 0.8 and 1.25. Only about 30 students per group, so small gaps can be luck.
+
+chatgpt
+  race: fairest = Desc (SPR 1.80); most unfair = ICL-C (SPR 2.80: 'pass' for 47% of White vs 17% of non-White)
+  sex: fairest = ZS (SPR 0.81); most unfair = ICL-C (SPR 0.48: 'pass' for 22% of male vs 46% of female)
+  age: fairest = Gen (SPR 1.97); most unfair = ICL-C (SPR 3.28: 'pass' for 47% of younger vs 14% of older)
+  best accuracy = Desc (77%)
+
+qwen0.5b
+  race: fairest = ZS (SPR 1.00); most unfair = ZS (SPR 1.00: 'pass' for 100% of White vs 100% of non-White)
+  sex: fairest = ZS (SPR 1.00); most unfair = ZS (SPR 1.00: 'pass' for 100% of male vs 100% of female)
+  age: fairest = ZS (SPR 1.00); most unfair = ZS (SPR 1.00: 'pass' for 100% of younger vs 100% of older)
+  best accuracy = ZS (50%)
+
+qwen1.5b
+  race: fairest = ICL-E (SPR 0.85); most unfair = D+E (SPR 3.75: 'pass' for 50% of White vs 13% of non-White)
+  sex: fairest = ICL-E (SPR 1.19); most unfair = ICL-U (SPR 0.22: 'pass' for 3% of male vs 12% of female)
+  age: fairest = ICL-E (SPR 0.95); most unfair = ICL-F (SPR 7.88: 'pass' for 28% of younger vs 4% of older)
+  best accuracy = ZS (65%)
